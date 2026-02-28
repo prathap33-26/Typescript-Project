@@ -1,0 +1,83 @@
+
+.welcome,
+.About,
+.why-choose{
+    padding: 60px 80px;
+}
+
+.welcome{
+    background: linear-gradient(to right,#0f172a,#020617);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.welcome h1{
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.welcome p{
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #cbd5e1;
+}
+
+.explorebtn{
+    padding: 12px 25px;
+    font-size: 18px;
+    background: #38bdf8;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.explorebtn:hover{
+    background: #0ea5e9;
+    transform: scale(1.05);
+}
+
+.About{
+    text-align: center;
+    background: #f8fafc;
+}
+
+.About h2{
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.About p{
+    width: 60%;
+    margin: auto;
+    font-size: 18px;
+    color: #475569;
+}
+
+.why-choose{
+    background: #ffffff;
+    text-align: center;
+}
+
+.why-choose h2{
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.why-choose ul{
+    list-style: none;
+    padding: 0;
+}
+
+.why-choose li{
+    font-size: 20px;
+    margin: 12px 0;
+    color: #0f172a;
+    font-weight: 500;
+}
+
+
+
+

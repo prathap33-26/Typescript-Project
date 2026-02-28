@@ -1,0 +1,39 @@
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 60px;
+    background: #05c9c9;   
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    height: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+#logo{
+    width: 120px;
+    cursor: pointer;
+}
+
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    margin-left: 30px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+
+nav a:hover{
+    color: #c421da;   
+}
+
+
+nav a:active{
+    color: #ddc808;
+}
+
+
